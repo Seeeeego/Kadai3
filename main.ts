@@ -39,7 +39,17 @@ hero.attack(en1);
 // TODO: Character を継承した Warrior クラスをつくる（extends）
 // TODO: attack をオーバーライドして、Character とは違う攻撃にする
 //       例) ダメージを2倍にする、専用のログを出す など
-
+class Warrior extends Character{
+    attack(target: Character): void {
+    // TODO: target の hp を this.attackPowerの二倍 の分だけ減らす
+    target.hp -= this.attackPower * 2;
+    // TODO: 攻撃の結果を console.log で表示する
+    //       例) 「勇者 の攻撃！ スライム に 20 ダメージ（残りHP: 30）」
+    console.log(`${this.name}の攻撃！${target.name}に${this.attackPower}ダメージ(残りHP:${target.hp})`);
+  }
+}
+const warrior = new Warrior("worrior",150,30);
+warrior.attack(en1);
 // ---------------------------------------------------
 // 発展（できた人向け）
 // ---------------------------------------------------
