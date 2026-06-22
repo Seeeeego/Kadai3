@@ -18,9 +18,9 @@ class Character {
     return this.hp;
   }
 
-  set Hp(value: number) {
+  set Hp(hp: number) {
     // もし設定されようとした値が 0 以下なら 0 に固定する
-    this.hp = value < 0 ? 0 : value;
+    this.hp = hp < 0 ? 0 : hp;
   }
  
   // 相手を攻撃するメソッド
